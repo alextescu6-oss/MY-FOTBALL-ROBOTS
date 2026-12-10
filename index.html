@@ -1,0 +1,171 @@
+
+
+<!DOCTYPE html>
+
+<html lang="ro">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MY FOOTBALL ROBOTS 1.1</title>
+
+<style>
+
+*{box-sizing:border-box}
+
+body{
+
+margin:0;padding:20px;
+
+background:#08111f;color:white;
+
+font-family:Arial,sans-serif;
+
+}
+
+header{text-align:center;padding:20px 0}
+
+h1{color:#25e69a;font-size:27px}
+
+.subtitle{color:#9baec5}
+
+.panel{
+
+background:#14243a;padding:18px;
+
+border-radius:14px;margin:15px 0;
+
+}
+
+input,select,button{
+
+width:100%;padding:14px;margin:8px 0;
+
+border-radius:9px;border:0;font-size:16px;
+
+}
+
+button{
+
+background:#16c784;color:#06140e;
+
+font-weight:bold;cursor:pointer;
+
+}
+
+.robot{
+
+padding:12px;background:#20344c;
+
+border-radius:9px;margin:8px 0;
+
+}
+
+#result{white-space:pre-wrap;line-height:1.6}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>⚽ MY FOOTBALL ROBOTS</h1>
+
+<p class="subtitle">VERSIUNEA 1.1 | FOOTBALL ANALYSIS</p>
+
+</header>
+
+<div class="panel">
+
+<h2>Analiză meci</h2>
+
+<input id="home" placeholder="Echipa gazdă">
+
+<input id="away" placeholder="Echipa oaspete">
+
+<select id="competition">
+
+<option value="">Alege campionatul</option>
+
+<option>Premier League</option>
+
+<option>La Liga</option>
+
+<option>Serie A</option>
+
+<option>Bundesliga</option>
+
+<option>Ligue 1</option>
+
+<option>Europa League</option>
+
+<option>Champions League</option>
+
+<option>Alt campionat</option>
+
+</select>
+
+<div class="robot">🤖 Robot 1 – 1X2</div>
+
+<div class="robot">🤖 Robot 2 – Cornere</div>
+
+<div class="robot">🤖 Robot 3 – Cartonașe</div>
+
+<div class="robot">🤖 Robot 4 – Șuturi</div>
+
+<div class="robot">🤖 Robot 5 – Analiză combinată</div>
+
+<button onclick="analyze()">ANALIZEAZĂ MECIUL</button>
+
+</div>
+
+<div class="panel">
+
+<h2>Rezultatul analizei</h2>
+
+<div id="result">Introdu echipele pentru a începe.</div>
+
+</div>
+
+<script>
+
+function analyze(){
+
+const home=document.getElementById("home").value.trim();
+
+const away=document.getElementById("away").value.trim();
+
+const league=document.getElementById("competition").value;
+
+if(!home || !away || !league){
+
+document.getElementById("result").textContent=
+
+"Completează echipele și campionatul.";
+
+return;
+
+}
+
+document.getElementById("result").textContent=
+
+"MECI: "+home+" - "+away+
+
+"\nCAMPIONAT: "+league+
+
+"\n\nROBОȚII SUNT CONFIGURAȚI PENTRU DEZVOLTARE."+
+
+"\n\nAceasta este interfața inițială."+
+
+"\nNu există încă date statistice sau predi
+cții reale.";
+</script>
+
+</body>
+
+</html>
